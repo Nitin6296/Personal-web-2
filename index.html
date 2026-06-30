@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="keywords" content="Nitin, Nitin portfolio, Nitin cybersecurity, Nitin programmer, Nitin Patna" />
+  <title>Nitin | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>Nitin<span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#collaborators" class="nav-link">Collaborators</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+      <li><a href="#rainy-season" class="nav-link">Monsoon</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+
+    <!-- ===== VIDEO SLIDESHOW BACKGROUND ===== -->
+    <div class="hero-video-wrap" id="heroVideoWrap">
+
+      <!-- SLIDE 1: Programmer at computer screen -->
+      <div class="vid-slide active" data-label="👨‍💻 Programmer at Work">
+        <video class="hero-bg-video" autoplay muted loop playsinline preload="auto">
+          <source src="https://assets.mixkit.co/videos/41642/41642-360.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <!-- SLIDE 2: Google / Big Tech company office -->
+      <div class="vid-slide" data-label="🏢 Big Tech · Google Campus">
+        <video class="hero-bg-video" muted loop playsinline preload="none">
+          <source src="https://assets.mixkit.co/videos/41656/41656-360.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <!-- SLIDE 3: Nmap / terminal hacking tool screen -->
+      <div class="vid-slide" data-label="🖥️ Nmap · Network Scanner">
+        <video class="hero-bg-video" muted loop playsinline preload="none">
+          <source src="https://assets.mixkit.co/videos/9757/9757-360.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <!-- SLIDE 4: Hacker / cybersecurity terminal -->
+      <div class="vid-slide" data-label="🔐 Cybersecurity · Ethical Hacking">
+        <video class="hero-bg-video" muted loop playsinline preload="none">
+          <source src="https://assets.mixkit.co/videos/47321/47321-360.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <!-- SLIDE 5: Code scrolling on screen (matrix / terminal) -->
+      <div class="vid-slide" data-label="⌨️ Code · Scrolling Terminal">
+        <video class="hero-bg-video" muted loop playsinline preload="none">
+          <source src="https://assets.mixkit.co/videos/22760/22760-360.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <!-- Overlay & effects -->
+      <div class="hero-video-overlay"></div>
+      <div class="hero-scanlines"></div>
+
+      <!-- Slide caption (bottom-left label) -->
+      <div class="vid-caption" id="vidCaption">
+        <span class="vid-caption-dot"></span>
+        <span class="vid-caption-text" id="vidCaptionText">👨‍💻 Programmer at Work</span>
+      </div>
+
+      <!-- Progress dots -->
+      <div class="vid-dots" id="vidDots">
+        <span class="vid-dot active"></span>
+        <span class="vid-dot"></span>
+        <span class="vid-dot"></span>
+        <span class="vid-dot"></span>
+        <span class="vid-dot"></span>
+      </div>
+
+      <!-- Progress bar -->
+      <div class="vid-progress-bar"><div class="vid-progress-fill" id="vidProgressFill"></div></div>
+    </div>
+
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Nitin</h1>
+      <div class="hero-roles">
+        <span class="role-prefix">I'm a </span>
+        <span class="typed-text" id="typed"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-tagline">Building the future — one line of code at a time.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">See My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="#" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" class="social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="social-icon" title="Twitter"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-avatar-ring">
+        <div class="hero-avatar">
+          <div class="glitch-wrap">
+            <img src="nitin.jpg" alt="Nitin" class="hero-img" />
+            <img src="ss.jpg" alt="" class="hero-img glitch-clone glitch-r" aria-hidden="true" />
+            <img src="ss.jpg" alt="" class="hero-img glitch-clone glitch-b" aria-hidden="true" />
+          </div>
+        </div>
+        <div class="ring ring-1"></div>
+        <div class="ring ring-2"></div>
+        <div class="ring ring-3"></div>
+        <div class="orbit-dot dot-1"></div>
+        <div class="orbit-dot dot-2"></div>
+        <div class="orbit-dot dot-3"></div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section about">
+    <div class="bg-video-layer">
+      <video autoplay muted loop playsinline preload="none">
+        <source src="https://assets.mixkit.co/videos/31562/31562-360.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="section-header">
+      <span class="section-tag">Who I Am</span>
+      <h2 class="section-title">About <span class="highlight">Me</span></h2>
+      <div class="title-line"></div>
+    </div>
+    <div class="about-container">
+      <div class="about-image-wrap">
+        <div class="about-img-box">
+          <div class="blob-bg"></div>
+          <div class="about-img-frame">
+            <img
+              src="https://images.unsplash.com/photo-1607799279861-4dd421887fb3?w=400&h=480&fit=crop&q=80"
+              alt="Programmer coding at night"
+              class="about-img tilt-img"
+            />
+            <div class="img-shimmer"></div>
+          </div>
+          <div class="about-img-badge">
+            <i class="fas fa-shield-alt"></i>
+            <span>Cyber</span>
+          </div>
+          <div class="about-img-glow"></div>
+          <div class="floating-tag tag-1"><i class="fab fa-python"></i> Python</div>
+          <div class="floating-tag tag-2"><i class="fas fa-lock"></i> Security</div>
+        </div>
+      </div>
+      <div class="about-text">
+        <h3>Hey There! I'm <span class="highlight">Nitin</span></h3>
+        <p>
+          I'm a passionate student from <strong>Patna, Bihar</strong> with a deep love for technology — especially where programming meets cybersecurity. I believe in building things that matter: tools that protect, apps that connect, and systems that empower.
+        </p>
+        <p>
+          Whether I'm crafting a real-time chat app with Firebase, designing a secure school PDF management system, or diving into ethical hacking concepts, I bring curiosity and commitment to everything I build. I'm constantly learning, always experimenting, and on a mission to become a future technology builder.
+        </p>
+        <p>
+          Outside of code, I'm someone who values friendship, family, and the thrill of solving a challenge nobody else could crack. I'm not just building projects — I'm building a future in tech.
+        </p>
+        <div class="about-info-grid">
+          <div class="info-item"><span class="info-label">Name</span><span class="info-val">Nitin</span></div>
+          <div class="info-item"><span class="info-label">Location</span><span class="info-val">Patna, Bihar</span></div>
+          <div class="info-item"><span class="info-label">Focus</span><span class="info-val">Cybersecurity & Dev</span></div>
+          <div class="info-item"><span class="info-label">Status</span><span class="info-val">Open to Collaborate</span></div>
+        </div>
+        <a href="#projects" class="btn btn-primary">See My Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section skills">
+    <div class="bg-video-layer">
+      <video autoplay muted loop playsinline preload="none">
+        <source src="https://assets.mixkit.co/videos/31497/31497-360.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="section-header">
+      <span class="section-tag">What I Know</span>
+      <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+      <div class="title-line"></div>
+    </div>
+    <div class="skills-container">
+      <div class="skills-text">
+        <h3>Skills & <span class="highlight">Expertise</span></h3>
+        <p>
+          I'm a self-driven programmer and cybersecurity learner who builds real projects independently. From front-end web apps to security toolkits and AI-adjacent projects, I work across multiple domains and am always adding new skills to my arsenal.
+        </p>
+        <p>
+          I thrive at the intersection of creativity and logic — designing beautiful UIs while keeping security at the core of everything I build.
+        </p>
+      </div>
+      <div class="skills-bars">
+        <div class="skill-item" data-percent="90">
+          <div class="skill-info">
+            <span class="skill-name"><i class="fab fa-html5"></i> HTML / CSS / JS</span>
+            <span class="skill-percent">90%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-item" data-percent="80">
+          <div class="skill-info">
+            <span class="skill-name"><i class="fab fa-python"></i> Python</span>
+            <span class="skill-percent">80%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-item" data-percent="70">
+          <div class="skill-info">
+            <span class="skill-name"><i class="fas fa-code"></i> C / C++</span>
+            <span class="skill-percent">70%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+        </div>
+        <div class="skill-item" data-percent="75">
+          <div class="skill-info">
+            <span class="skill-name"><i class="fas fa-network-wired"></i> Networking</span>
+            <span class="skill-percent">75%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+        </div>
+        <div class="skill-item" data-percent="65">
+          <div class="skill-info">
+            <span class="skill-name"><i class="fas fa-user-secret"></i> Ethical Hacking</span>
+            <span class="skill-percent">65%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COLLABORATORS ===== -->
+  <section id="collaborators" class="section collaborators">
+    <video class="collab-bg-video" autoplay muted loop playsinline preload="none">
+      <source src="https://assets.mixkit.co/videos/22760/22760-360.mp4" type="video/mp4" />
+    </video>
+    <div class="collab-bg-glow"></div>
+    <div class="section-header">
+      <span class="section-tag">The Crew</span>
+      <h2 class="section-title">Our <span class="highlight">Collaborators</span></h2>
+      <div class="title-line"></div>
+      <p class="section-desc">A few of the people who build, break, and ship alongside me. Hover a name to see what they bring to the table.</p>
+    </div>
+
+    <div class="collab-marquee" id="collabMarquee">
+      <div class="collab-track-clip">
+        <div class="collab-track" id="collabTrack">
+          <!-- Set A -->
+          <div class="collab-name"
+               data-bio="Backend wizard who lives in the terminal and never trusts an API he hasn't load-tested himself."
+               data-skill="Node.js"
+               data-skill2="PostgreSQL"
+               data-icon="fa-server">Pritam Kumar</div>
+
+          <div class="collab-name"
+               data-bio="Frontend perfectionist obsessed with pixel-perfect UI, micro-interactions, and buttery-smooth animation."
+               data-skill="React"
+               data-skill2="Tailwind CSS"
+               data-icon="fa-palette">Abhinav Kumar</div>
+
+          <div class="collab-name"
+               data-bio="Network &amp; security tinkerer who's always probing for the one open port everyone else missed."
+               data-skill="Linux"
+               data-skill2="Wireshark"
+               data-icon="fa-network-wired">Aman Kumar</div>
+
+          <div class="collab-name"
+               data-bio="Data &amp; automation guy who'd rather write a script than do the same task twice by hand."
+               data-skill="Python"
+               data-skill2="REST APIs"
+               data-icon="fa-robot">Aditya Raj</div>
+
+          <div class="collab-name collab-lead"
+               data-bio="Full-stack builder &amp; cybersecurity learner — the one tying this whole crew together."
+               data-skill="JavaScript"
+               data-skill2="Ethical Hacking"
+               data-icon="fa-shield-alt">Nitin Kumar <span class="collab-star">*</span></div>
+
+          <!-- Set B (duplicate for seamless loop) -->
+          <div class="collab-name" aria-hidden="true"
+               data-bio="Backend wizard who lives in the terminal and never trusts an API he hasn't load-tested himself."
+               data-skill="Node.js"
+               data-skill2="PostgreSQL"
+               data-icon="fa-server">Pritam Kumar</div>
+
+          <div class="collab-name" aria-hidden="true"
+               data-bio="Frontend perfectionist obsessed with pixel-perfect UI, micro-interactions, and buttery-smooth animation."
+               data-skill="React"
+               data-skill2="Tailwind CSS"
+               data-icon="fa-palette">Abhinav Kumar</div>
+
+          <div class="collab-name" aria-hidden="true"
+               data-bio="Network &amp; security tinkerer who's always probing for the one open port everyone else missed."
+               data-skill="Linux"
+               data-skill2="Wireshark"
+               data-icon="fa-network-wired">Aman Kumar</div>
+
+          <div class="collab-name" aria-hidden="true"
+               data-bio="Data &amp; automation guy who'd rather write a script than do the same task twice by hand."
+               data-skill="Python"
+               data-skill2="REST APIs"
+               data-icon="fa-robot">Aditya Raj</div>
+
+          <div class="collab-name collab-lead" aria-hidden="true"
+               data-bio="Full-stack builder &amp; cybersecurity learner — the one tying this whole crew together."
+               data-skill="JavaScript"
+               data-skill2="Ethical Hacking"
+               data-icon="fa-shield-alt">Nitin Kumar <span class="collab-star">*</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Shared floating tooltip, positioned via JS so it can never be clipped by the marquee -->
+    <div id="collabTooltip">
+      <span class="collab-tooltip-skill" id="collabTooltipSkill1"></span>
+      <span class="collab-tooltip-skill" id="collabTooltipSkill2"></span>
+      <p id="collabTooltipBio"></p>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="section services">
+    <div class="bg-video-layer">
+      <video autoplay muted loop playsinline preload="none">
+        <source src="https://assets.mixkit.co/videos/3524/3524-360.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="section-header">
+      <span class="section-tag">What I Do</span>
+      <h2 class="section-title">My <span class="highlight">Services</span></h2>
+      <div class="title-line"></div>
+    </div>
+    <p class="section-desc">
+      From building full-stack web apps to analyzing security vulnerabilities and crafting AI-powered tools — here's how I apply my skills to create real-world impact.
+    </p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+        <h3>Web Development</h3>
+        <p>I build modern, responsive websites and web apps using HTML, CSS, JavaScript, and backend services like Firebase and Supabase. From sleek portfolios to full-featured school management systems — I bring ideas to life on the web.</p>
+        <div class="service-glow"></div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-shield-virus"></i></div>
+        <h3>Cybersecurity Analysis</h3>
+        <p>With a strong foundation in networking, ethical hacking, and security concepts, I analyze vulnerabilities, build security tools, and understand how systems can be protected. Security isn't an afterthought — it's in the design.</p>
+        <div class="service-glow"></div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-tools"></i></div>
+        <h3>Tool Building</h3>
+        <p>I love creating custom tools that solve real problems — cybersecurity toolkits, Python automation scripts, chat apps with admin controls, and more. If there's a problem worth solving, I'll build a tool for it.</p>
+        <div class="service-glow"></div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-robot"></i></div>
+        <h3>AI Projects</h3>
+        <p>I build AI-adjacent projects and assistants that bring intelligent features into everyday apps. From AI chat assistants to smart automation pipelines, I explore how artificial intelligence can power the next generation of software.</p>
+        <div class="service-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section projects">
+    <div class="bg-video-layer">
+      <video autoplay muted loop playsinline preload="none">
+        <source src="https://assets.mixkit.co/videos/30/30-360.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="section-header">
+      <span class="section-tag">What I've Built</span>
+      <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+      <div class="title-line"></div>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-img">
+          <!-- ScholarVault: PDF / school / documents theme -->
+          <img
+            src="jj.png"
+            alt="ScholarVault"
+            class="proj-img"
+          />
+          <div class="project-overlay">
+            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-tag">Web App · Supabase</span>
+          <h3>ScholarVault</h3>
+          <p>A school chapter PDF management system with role-based access (Admin & Student), PDF upload/preview, glassmorphism dark UI, and an anime video background on login.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img">
+          <!-- Chat app: real-time messaging / chat bubbles theme -->
+          <img
+            src="ff.png"
+            alt="Nitin's Cyber World Chat App"
+            class="proj-img"
+          />
+          <div class="project-overlay">
+            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-tag">Real-Time · Firebase</span>
+          <h3>Nitin's Cyber World</h3>
+          <p>A Firebase-powered real-time web chat app with online presence tracking, admin moderation (message deletion, user banning), and a custom animated fire butterfly canvas background.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img">
+          <!-- Cybersecurity toolkit: terminal / hacking / nmap theme -->
+          <img
+            src="https://images.unsplash.com/photo-1563206767-5b18f218e8de?w=600&h=300&fit=crop&q=80"
+            alt="Cybersecurity Toolkit"
+            class="proj-img"
+          />
+          <div class="project-overlay">
+            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-tag">Security · Python</span>
+          <h3>Cybersecurity Toolkit</h3>
+          <p>A collection of custom security tools for vulnerability scanning, network analysis, and penetration testing practice. Built to learn and apply real-world cybersecurity concepts.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img">
+          <!-- AI Assistant: robot / AI / neural network theme -->
+          <img
+            src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&h=300&fit=crop&q=80"
+            alt="AI Assistant"
+            class="proj-img"
+          />
+          <div class="project-overlay">
+            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-tag">AI · Web</span>
+          <h3>AI Assistant</h3>
+          <p>A personal AI-powered assistant built with web technologies, capable of answering queries and performing intelligent tasks — a hands-on exploration of AI integration in web apps.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img">
+          <!-- Python automation: code / scripting / terminal theme -->
+          <img
+            src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600&h=300&fit=crop&q=80"
+            alt="Python Automation Suite"
+            class="proj-img"
+          />
+          <div class="project-overlay">
+            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-tag">Automation · Python</span>
+          <h3>Python Automation Suite</h3>
+          <p>A suite of Python scripts that automate repetitive tasks — from file management and data processing to scheduled jobs and web scraping. Productivity, scripted.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section contact">
+    <div class="bg-video-layer">
+      <video autoplay muted loop playsinline preload="none">
+        <source src="https://assets.mixkit.co/active_storage/video_items/99994/1718655757/99994-video-360.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="section-header">
+      <span class="section-tag">Say Hello</span>
+      <h2 class="section-title">Contact <span class="highlight">Me</span></h2>
+      <div class="title-line"></div>
+    </div>
+    <div class="contact-container">
+      <div class="contact-info">
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <h4>Location</h4>
+            <p>Patna, Bihar, India</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <h4>Email</h4>
+            <p>ngrok.cloudflare@gmail.com</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fab fa-github"></i></div>
+          <div>
+            <h4>GitHub</h4>
+            <p>github.com/nitin</p>
+          </div>
+        </div>
+        <div class="contact-socials">
+          <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <input type="text" placeholder="Your Name" required />
+          <i class="fas fa-user form-icon"></i>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Your Email" required />
+          <i class="fas fa-envelope form-icon"></i>
+        </div>
+        <div class="form-group">
+          <input type="text" placeholder="Subject" />
+          <i class="fas fa-tag form-icon"></i>
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+          <i class="fas fa-comment form-icon textarea-icon"></i>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <!-- ===== RAINY SEASON ===== -->
+  <section id="rainy-season" class="section rainy-season">
+    <div class="rain-overlay-fx" aria-hidden="true"></div>
+
+    <div class="rain-video-grid">
+      <div class="rain-video-cell">
+        <video autoplay muted loop playsinline preload="none">
+          <source src="https://assets.mixkit.co/videos/6806/6806-360.mp4" type="video/mp4" />
+        </video>
+        <span class="rain-cell-label">Heavy Rain · Forest</span>
+      </div>
+      <div class="rain-video-cell">
+        <video autoplay muted loop playsinline preload="none">
+          <source src="https://assets.mixkit.co/videos/4422/4422-360.mp4" type="video/mp4" />
+        </video>
+        <span class="rain-cell-label">Thunderstorm · Night</span>
+      </div>
+      <div class="rain-video-cell">
+        <video autoplay muted loop playsinline preload="none">
+          <source src="https://assets.mixkit.co/videos/4331/4331-360.mp4" type="video/mp4" />
+        </video>
+        <span class="rain-cell-label">Rainy City Streets</span>
+      </div>
+      <div class="rain-video-cell">
+        <video autoplay muted loop playsinline preload="none">
+          <source src="https://assets.mixkit.co/videos/22729/22729-360.mp4" type="video/mp4" />
+        </video>
+        <span class="rain-cell-label">Gloomy Rainy Afternoon</span>
+      </div>
+    </div>
+
+    <div class="rain-content">
+      <div class="section-header">
+        <span class="section-tag">Monsoon Watch 2026</span>
+        <h2 class="section-title">It's <span class="highlight">Rainy Season</span></h2>
+        <div class="title-line"></div>
+        <p class="section-desc">Dark skies, heavy clouds, and the kind of rain that makes you want to keep building. Here's when India's southwest monsoon comes and goes.</p>
+      </div>
+
+      <div class="monsoon-cards">
+        <div class="monsoon-card">
+          <div class="monsoon-icon"><i class="fas fa-cloud-showers-heavy"></i></div>
+          <h3>Onset Begins</h3>
+          <p class="monsoon-date">~26 May, 2026</p>
+          <p class="monsoon-sub">Southwest monsoon makes landfall over Kerala, marking the official start of India's rainy season. It then advances north over the following weeks.</p>
+        </div>
+        <div class="monsoon-card">
+          <div class="monsoon-icon"><i class="fas fa-bolt"></i></div>
+          <h3>Peak Monsoon</h3>
+          <p class="monsoon-date">June – August</p>
+          <p class="monsoon-sub">The core rainy months, when most of the country sees its heaviest and most consistent rainfall, covering nearly the whole of India by early-to-mid July.</p>
+        </div>
+        <div class="monsoon-card">
+          <div class="monsoon-icon"><i class="fas fa-wind"></i></div>
+          <h3>Withdrawal Starts</h3>
+          <p class="monsoon-date">From 1 September</p>
+          <p class="monsoon-sub">Monsoon retreat from the extreme northwest can't begin before September 1, after which a steady withdrawal moves south across the country.</p>
+        </div>
+        <div class="monsoon-card">
+          <div class="monsoon-icon"><i class="fas fa-sun"></i></div>
+          <h3>Season Ends</h3>
+          <p class="monsoon-date">By ~15 October</p>
+          <p class="monsoon-sub">The southwest monsoon fully withdraws from the entire country only after October 1, typically wrapping up across the southern peninsula by mid-October.</p>
+        </div>
+      </div>
+
+      <p class="monsoon-note"><i class="fas fa-circle-info"></i> Dates are IMD long-period averages and 2026 forecasts — actual onset/withdrawal shifts a few days every year.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p><span class="logo-bracket">&lt;</span>Nitin<span class="logo-bracket">/&gt;</span></p>
+    <p>This is my digital portfolio &copy; 2025. All Rights Reserved.</p>
+    <p class="footer-love">Made with <i class="fas fa-heart"></i> & lots of <i class="fas fa-coffee"></i></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
